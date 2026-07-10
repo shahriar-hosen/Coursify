@@ -1,0 +1,19 @@
+.shop-section{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+}
+.course-details{
+    width: 75%;
+    border-right: 1px solid gray;
+}
+.submit-design {
+    color: #05A1C0 !important;
+    border: 1px solid #05A1C0 !important;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-size: 20px;
+}
+.submit-design:hover {
+    background-color: #05A1C0 !important;
+    color: #fff !important;
+}

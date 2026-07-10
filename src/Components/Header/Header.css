@@ -1,0 +1,11 @@
+nav{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.submit-design {
+    color: #05A1C0 !important;
+    border: 1px solid #05A1C0 !important;
+}
+.submit-design:hover {
+    background-color: #05A1C0 !important;
+    color: #fff !important;
+}
